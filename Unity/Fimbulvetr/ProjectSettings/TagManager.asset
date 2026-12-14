@@ -4,19 +4,16 @@
 TagManager:
   serializedVersion: 3
   tags:
-  - Increase
-  - Decrease
-  - Food
-  - Water
-  - NightZone
+  - cube
+  - floor
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Floor
   - Water
   - UI
-  - 
+  - Player
   - 
   - 
   - 
