@@ -500,6 +500,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Camera: {fileID: 1823688466}
+  rb: {fileID: 77162582}
+  KBE: {fileID: 1693487725}
 --- !u!114 &77162584
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -507,7 +509,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 77162575}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c411e358cea2784478db0c165e4d17cb, type: 3}
   m_Name: 
@@ -580,7 +582,7 @@ Light:
   serializedVersion: 11
   m_Type: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 130000
+  m_Intensity: 60573.402
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -1170,7 +1172,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &948159849
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1822,13 +1824,14 @@ GameObject:
   - component: {fileID: 1693487722}
   - component: {fileID: 1693487723}
   - component: {fileID: 1693487724}
+  - component: {fileID: 1693487725}
   m_Layer: 0
   m_Name: Cube Enemy
   m_TagString: cube
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!65 &1693487717
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1912,7 +1915,7 @@ Transform:
   m_GameObject: {fileID: 1693487716}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: 6.64, y: 4.01, z: -24.6}
+  m_LocalPosition: {x: -0.11, y: 4.01, z: -66.7}
   m_LocalScale: {x: 3.2539, y: 3.2539, z: 3.2539}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1995,6 +1998,27 @@ MonoBehaviour:
   attackRange: 3
   playerInSightRange: 0
   playerInAttackRange: 0
+--- !u!114 &1693487725
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1693487716}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a208556278c41c4c9c83e7c21e119fd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Combat: {fileID: 77162583}
+  rb: {fileID: 1693487723}
+  SetNavMeshTrue:
+    m_PersistentCalls:
+      m_Calls: []
+  SetNavMeshFalse:
+    m_PersistentCalls:
+      m_Calls: []
+  KBforce: 0
 --- !u!1 &1823688464
 GameObject:
   m_ObjectHideFlags: 0
