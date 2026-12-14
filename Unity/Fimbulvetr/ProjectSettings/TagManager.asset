@@ -6,6 +6,13 @@ TagManager:
   tags:
   - cube
   - floor
+  - Water
+  - NightZone
+  - Decrease
+  - Increase
+  - Food
+  - friendly
+  - friendly food
   layers:
   - Default
   - TransparentFX
