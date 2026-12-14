@@ -4,7 +4,7 @@ public class Combat : MonoBehaviour
 {
     public Camera m_Camera;
     public Rigidbody rb;
-    public KNOCKBACKABLEENEMY KBE;
+    public PutToSleep PTS;
 
     void awake()
     {
@@ -25,10 +25,10 @@ public class Combat : MonoBehaviour
             {
                 string tag = hitData.collider.tag;
 
-                if (tag == "cube")
+                if (tag == "friendly food")
                 {
-                    Debug.Log("Ray Hit Something");
-                    KBE.KnockBack(-100);
+                    Debug.Log("Ray Hit food");
+                    PTS.nap();
                 }
                 else
                 {
