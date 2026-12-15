@@ -1239,7 +1239,7 @@ MonoBehaviour:
       m_Type:
         m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
           PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: 168
+      m_SerializableObject: 8
     m_Space: -1
   m_Property:
     name: A
@@ -1273,7 +1273,7 @@ MonoBehaviour:
       m_Type:
         m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
           PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: 240
+      m_SerializableObject: 12
     m_Space: -1
   m_Property:
     name: B
@@ -1377,7 +1377,7 @@ MonoBehaviour:
       m_Type:
         m_SerializableType: UnityEditor.VFX.OrientedBox, Unity.VisualEffectGraph.Editor,
           Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-      m_SerializableObject: '{"center":{"x":0.0,"y":40.0,"z":0.0},"angles":{"x":0.0,"y":0.0,"z":0.0},"size":{"x":100.0,"y":1.0,"z":100.0}}'
+      m_SerializableObject: '{"center":{"x":0.0,"y":20.0,"z":0.0},"angles":{"x":0.0,"y":0.0,"z":0.0},"size":{"x":100.0,"y":1.0,"z":100.0}}'
     m_Space: 0
   m_Property:
     name: Box
