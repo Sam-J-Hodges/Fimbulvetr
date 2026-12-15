@@ -1983,13 +1983,13 @@ MonoBehaviour:
     m_Value: 1000
   baseHeight:
     m_OverrideState: 1
-    m_Value: 4
+    m_Value: 10
   maximumHeight:
     m_OverrideState: 1
-    m_Value: 607
+    m_Value: 400
   meanFreePath:
     m_OverrideState: 1
-    m_Value: 4
+    m_Value: 10
   enableVolumetricFog:
     m_OverrideState: 1
     m_Value: 1
@@ -2001,7 +2001,7 @@ MonoBehaviour:
     m_Value: 1
   depthExtent:
     m_OverrideState: 1
-    m_Value: 36.1
+    m_Value: 50
   denoisingMode:
     m_OverrideState: 1
     m_Value: 2
