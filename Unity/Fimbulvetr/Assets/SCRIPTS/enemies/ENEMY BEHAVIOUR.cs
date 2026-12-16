@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.AI;
+using UnityEngine.Events;
 
 public class ENEMYBEHAVIOUR : MonoBehaviour
 {
@@ -9,6 +10,7 @@ public class ENEMYBEHAVIOUR : MonoBehaviour
 
     public LayerMask whatIsGround, whatIsPlayer;
 
+    [SerializeField] UnityEvent EnemyTest;
     //patroling
     public Vector3 walkPoint;
     bool walkPointSet;
@@ -104,4 +106,8 @@ public class ENEMYBEHAVIOUR : MonoBehaviour
         Destroy(gameObject);
     }
 
+    public void ActivateTest()
+    {
+        EnemyTest.Invoke();
+    }
 }
