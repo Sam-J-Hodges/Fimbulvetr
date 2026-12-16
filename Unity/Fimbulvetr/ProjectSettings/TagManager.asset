@@ -9,6 +9,7 @@ TagManager:
   - Food
   - Water
   - NightZone
+  - Fire
   layers:
   - Default
   - TransparentFX

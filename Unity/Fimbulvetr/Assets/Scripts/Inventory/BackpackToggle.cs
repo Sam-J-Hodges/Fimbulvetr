@@ -3,6 +3,7 @@ using UnityEngine;
 public class BackpackToggle : MonoBehaviour
 {
     [SerializeField] private GameObject BackpackUI;
+    [SerializeField] private GameObject CookingMenu;
     [SerializeField] private MonoBehaviour playerMovement;
     [SerializeField] private MonoBehaviour cameraControl;
 
@@ -10,26 +11,16 @@ public class BackpackToggle : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.B))
         {
-            if (BackpackUI.activeSelf == true)
-            {
-                BackpackUI.SetActive(false);
+            if (!BackpackUI.activeSelf && CookingMenu.activeSelf)
+            return;
 
-                Cursor.lockState = CursorLockMode.Locked;
-                Cursor.visible = false;
-
-                playerMovement.enabled = true;
-                cameraControl.enabled = true;
-            }
-            else
-            {
-                BackpackUI.SetActive(true);
-
-                Cursor.lockState = CursorLockMode.None;
-                Cursor.visible = true;
-
-                playerMovement.enabled = false;
-                cameraControl.enabled = false;
-            }
+            bool isOpening = !BackpackUI.activeSelf;
+            BackpackUI.SetActive(isOpening);
+            
+            Cursor.lockState = isOpening ? CursorLockMode.None : CursorLockMode.Locked;
+            Cursor.visible = isOpening;
+            playerMovement.enabled = !isOpening;
+            cameraControl.enabled = !isOpening;
         }
     }
 }
