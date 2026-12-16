@@ -26,10 +26,12 @@ public class WEEPINGENEMY : MonoBehaviour
 
         if (Physics.Raycast(ray, out hitData))
         {
-            string tag = hitData.collider.tag;
-            Debug.Log("Ray hit " + tag);
+            GameObject hit = hitData.collider.gameObject;
+            string tag = hit.name;
+            Debug.Log(tag);
+            
 
-            if (tag == "cube")
+            if (tag == "weeping cube")
             {
                 LookAtWeeping.Invoke();
             }
@@ -37,6 +39,11 @@ public class WEEPINGENEMY : MonoBehaviour
             {
                 LookNotAtWeeping.Invoke();
             }
+        }
+        else
+        {
+            Debug.Log("Not looking at anything");
+            LookNotAtWeeping.Invoke();
         }
 
     }
