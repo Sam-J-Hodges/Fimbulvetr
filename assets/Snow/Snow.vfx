@@ -307,7 +307,7 @@ MonoBehaviour:
   - {fileID: 114780028408030698}
   - {fileID: 114063133802684794}
   dataType: 0
-  capacity: 1000000
+  capacity: 90000
   stripCapacity: 16
   particlePerStripCount: 16
   needsComputeBounds: 0
@@ -973,7 +973,7 @@ MonoBehaviour:
       m_Type:
         m_SerializableType: UnityEditor.VFX.Vector, Unity.VisualEffectGraph.Editor,
           Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-      m_SerializableObject: '{"vector":{"x":0.0,"y":-6.0,"z":0.0}}'
+      m_SerializableObject: '{"vector":{"x":0.0,"y":-4.0,"z":0.0}}'
     m_Space: 0
   m_Property:
     name: Force
@@ -1239,7 +1239,7 @@ MonoBehaviour:
       m_Type:
         m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
           PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: 168
+      m_SerializableObject: 5
     m_Space: -1
   m_Property:
     name: A
@@ -1273,7 +1273,7 @@ MonoBehaviour:
       m_Type:
         m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
           PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: 240
+      m_SerializableObject: 9
     m_Space: -1
   m_Property:
     name: B
@@ -1308,7 +1308,7 @@ MonoBehaviour:
   compositionPosition: 0
   compositionAxes: 0
   compositionDirection: 0
-  positionMode: 0
+  positionMode: 1
   spawnMode: 0
   shape: 1
   heightMode: 1
@@ -1377,7 +1377,7 @@ MonoBehaviour:
       m_Type:
         m_SerializableType: UnityEditor.VFX.OrientedBox, Unity.VisualEffectGraph.Editor,
           Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-      m_SerializableObject: '{"center":{"x":0.0,"y":40.0,"z":0.0},"angles":{"x":0.0,"y":0.0,"z":0.0},"size":{"x":200.0,"y":1.0,"z":200.0}}'
+      m_SerializableObject: '{"center":{"x":0.0,"y":5.0,"z":0.0},"angles":{"x":0.0,"y":0.0,"z":0.0},"size":{"x":100.0,"y":1.0,"z":100.0}}'
     m_Space: 0
   m_Property:
     name: Box
